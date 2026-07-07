@@ -1,4 +1,4 @@
-```html
+```html id="3xj98f"
 <!DOCTYPE html>
 <html lang="pt-BR">
 <head>
@@ -15,64 +15,128 @@
 
 body{
     font-family:Arial, Helvetica, sans-serif;
-    background:#f4f8f7;
+    background:#e8f5ff;
     color:#333;
-    line-height:1.6;
+    line-height:1.7;
 }
 
 header{
-    background:#2e8b57;
+    background:linear-gradient(90deg,#1565c0,#2e7d32);
     color:white;
-    padding:25px;
     text-align:center;
+    padding:35px;
+}
+
+header h1{
+    font-size:40px;
+}
+
+header p{
+    margin-top:10px;
 }
 
 nav{
-    margin-top:15px;
+    margin-top:20px;
 }
 
 nav a{
     color:white;
     text-decoration:none;
-    margin:0 15px;
+    margin:15px;
     font-weight:bold;
+}
+
+nav a:hover{
+    color:#c8e6c9;
 }
 
 main{
     width:90%;
-    max-width:1000px;
+    max-width:1100px;
     margin:30px auto;
 }
 
 section{
     background:white;
-    padding:20px;
-    margin-bottom:20px;
-    border-radius:10px;
-    box-shadow:0 2px 8px rgba(0,0,0,0.1);
+    padding:25px;
+    margin-bottom:25px;
+    border-radius:12px;
+    box-shadow:0 3px 8px rgba(0,0,0,.15);
+}
+
+section h2{
+    color:#1565c0;
+    margin-bottom:15px;
 }
 
 article{
     background:#e8f5e9;
-    padding:15px;
     margin-top:15px;
-    border-left:6px solid #2e8b57;
-    border-radius:6px;
+    padding:18px;
+    border-left:6px solid #2e7d32;
+    border-radius:8px;
+}
+
+.cards{
+    display:flex;
+    gap:20px;
+    flex-wrap:wrap;
+    margin-top:20px;
+}
+
+.card{
+    flex:1;
+    min-width:220px;
+    background:#f1f8e9;
+    border-top:6px solid #1565c0;
+    border-radius:10px;
+    padding:20px;
+}
+
+.card h3{
+    color:#2e7d32;
+    margin-bottom:10px;
 }
 
 aside{
-    background:#fff3cd;
+    background:#dcedff;
+    border-left:6px solid #1565c0;
     padding:20px;
-    border-left:6px solid #ffc107;
-    border-radius:8px;
-    margin-bottom:20px;
+    border-radius:10px;
+    margin-bottom:25px;
+}
+
+ul{
+    margin-left:25px;
+}
+
+table{
+    width:100%;
+    border-collapse:collapse;
+    margin-top:20px;
+}
+
+table th{
+    background:#1565c0;
+    color:white;
+}
+
+table td, table th{
+    border:1px solid #ccc;
+    padding:12px;
+    text-align:center;
+}
+
+tr:nth-child(even){
+    background:#f5fff5;
 }
 
 footer{
-    background:#2e8b57;
+    background:#2e7d32;
     color:white;
     text-align:center;
-    padding:15px;
+    padding:20px;
+    margin-top:30px;
 }
 </style>
 
@@ -80,70 +144,160 @@ footer{
 <body>
 
 <header>
-    <h1>Empatia e Cooperação</h1>
 
-    <nav>
-        <a href="#empatia">Empatia</a>
-        <a href="#cooperacao">Cooperação</a>
-        <a href="#beneficios">Benefícios</a>
-    </nav>
+<h1>Empatia e Cooperação</h1>
+
+<p>Construindo um mundo melhor através do respeito, da solidariedade e do trabalho em equipe.</p>
+
+<nav>
+<a href="#">Início</a>
+<a href="#">Empatia</a>
+<a href="#">Cooperação</a>
+<a href="#">Benefícios</a>
+<a href="#">Contato</a>
+</nav>
+
 </header>
 
 <main>
 
-<section id="empatia">
-    <h2>O que é Empatia?</h2>
-    <p>
-        Empatia é a capacidade de compreender os sentimentos,
-        pensamentos e necessidades das outras pessoas, promovendo
-        respeito, diálogo e convivência saudável.
-    </p>
+<section>
+
+<h2>O que é Empatia?</h2>
+
+<p>
+Empatia é a capacidade de compreender os sentimentos e as necessidades das outras pessoas. Quando praticamos a empatia, ouvimos com atenção, respeitamos opiniões diferentes e contribuímos para uma convivência mais harmoniosa.
+</p>
+
 </section>
 
-<section id="cooperacao">
-    <h2>Cooperação</h2>
+<section>
 
-    <article>
-        <h3>Trabalho em equipe</h3>
-        <p>
-            Cooperar significa unir esforços para alcançar objetivos
-            comuns, valorizando a participação de todos.
-        </p>
-    </article>
+<h2>O que é Cooperação?</h2>
 
-    <article>
-        <h3>Respeito às diferenças</h3>
-        <p>
-            Quando colaboramos, aprendemos a ouvir opiniões diferentes
-            e encontramos soluções mais criativas e eficientes.
-        </p>
-    </article>
+<p>
+Cooperação significa trabalhar em conjunto para alcançar um objetivo comum. Cada pessoa contribui com suas habilidades, tornando o grupo mais forte e eficiente.
+</p>
+
+<article>
+
+<h3>Exemplo na Escola</h3>
+
+<p>
+Dividir tarefas em um trabalho escolar, ajudar colegas com dificuldades e respeitar as ideias de todos são exemplos de cooperação.
+
+</p>
+
+</article>
+
+</section>
+
+<section>
+
+<h2>Valores Importantes</h2>
+
+<div class="cards">
+
+<div class="card">
+<h3>💙 Respeito</h3>
+<p>Valorizar cada pessoa e suas diferenças.</p>
+</div>
+
+<div class="card">
+<h3>💚 Solidariedade</h3>
+<p>Ajudar quem precisa sem esperar recompensa.</p>
+</div>
+
+<div class="card">
+<h3>🤝 União</h3>
+<p>Juntos conseguimos resultados melhores.</p>
+</div>
+
+</div>
+
 </section>
 
 <aside>
-    <h3>Frase inspiradora</h3>
-    <p>
-        "Pequenos gestos de empatia podem transformar grandes desafios
-        em oportunidades de cooperação."
-    </p>
+
+<h2>Frase Inspiradora</h2>
+
+<p>
+"Quando existe empatia, nasce o respeito. Quando existe cooperação, surgem grandes conquistas."
+</p>
+
 </aside>
 
-<section id="beneficios">
-    <h2>Benefícios</h2>
+<section>
 
-    <ul>
-        <li>Melhora a comunicação.</li>
-        <li>Fortalece amizades.</li>
-        <li>Reduz conflitos.</li>
-        <li>Incentiva o trabalho em equipe.</li>
-        <li>Cria um ambiente mais acolhedor.</li>
-    </ul>
+<h2>Benefícios da Empatia e Cooperação</h2>
+
+<ul>
+<li>Melhora o relacionamento entre as pessoas.</li>
+<li>Reduz conflitos.</li>
+<li>Fortalece amizades.</li>
+<li>Estimula o trabalho em equipe.</li>
+<li>Desenvolve responsabilidade.</li>
+<li>Cria um ambiente mais acolhedor.</li>
+<li>Promove respeito às diferenças.</li>
+</ul>
+
+</section>
+
+<section>
+
+<h2>Comparação</h2>
+
+<table>
+
+<tr>
+<th>Com Empatia</th>
+<th>Sem Empatia</th>
+</tr>
+
+<tr>
+<td>Escuta as pessoas.</td>
+<td>Ignora sentimentos.</td>
+</tr>
+
+<tr>
+<td>Resolve conflitos com diálogo.</td>
+<td>Cria discussões.</td>
+</tr>
+
+<tr>
+<td>Colabora em equipe.</td>
+<td>Pensa apenas em si.</td>
+</tr>
+
+</table>
+
+</section>
+
+<section>
+
+<h2>Como Praticar?</h2>
+
+<ol>
+<li>Ouça antes de responder.</li>
+<li>Respeite opiniões diferentes.</li>
+<li>Ajude quem estiver com dificuldades.</li>
+<li>Compartilhe conhecimentos.</li>
+<li>Seja gentil em suas atitudes.</li>
+<li>Valorize o trabalho em equipe.</li>
+</ol>
+
 </section>
 
 </main>
 
 <footer>
-    <p>Projeto Web - Tema: Empatia e Cooperação</p>
+
+<p><strong>Projeto HTML e CSS</strong></p>
+
+<p>Tema: Empatia e Cooperação</p>
+
+<p>Desenvolvido para fins educacionais.</p>
+
 </footer>
 
 </body>
