@@ -1,3 +1,4 @@
+```html
 <!DOCTYPE html>
 <html lang="pt-BR">
 <head>
@@ -13,87 +14,65 @@
 }
 
 body{
-    font-family: Arial, sans-serif;
-    background:#eef7f4;
+    font-family:Arial, Helvetica, sans-serif;
+    background:#f4f8f7;
     color:#333;
+    line-height:1.6;
 }
 
 header{
     background:#2e8b57;
     color:white;
+    padding:25px;
     text-align:center;
-    padding:30px;
 }
 
 nav{
-    background:#246b45;
-}
-
-nav ul{
-    display:flex;
-    justify-content:center;
-    list-style:none;
-}
-
-nav li{
-    margin:0 15px;
+    margin-top:15px;
 }
 
 nav a{
-    display:block;
     color:white;
     text-decoration:none;
-    padding:15px;
-}
-
-nav a:hover{
-    background:#1b5235;
+    margin:0 15px;
+    font-weight:bold;
 }
 
 main{
-    display:grid;
-    grid-template-columns:3fr 1fr;
-    gap:20px;
-    max-width:1100px;
-    margin:20px auto;
-    padding:20px;
+    width:90%;
+    max-width:1000px;
+    margin:30px auto;
 }
 
-section, article, aside{
+section{
     background:white;
     padding:20px;
+    margin-bottom:20px;
     border-radius:10px;
-    box-shadow:0 2px 6px rgba(0,0,0,.2);
+    box-shadow:0 2px 8px rgba(0,0,0,0.1);
 }
 
-h2{
-    color:#2e8b57;
-    margin-bottom:10px;
+article{
+    background:#e8f5e9;
+    padding:15px;
+    margin-top:15px;
+    border-left:6px solid #2e8b57;
+    border-radius:6px;
 }
 
-aside ul{
-    padding-left:20px;
+aside{
+    background:#fff3cd;
+    padding:20px;
+    border-left:6px solid #ffc107;
+    border-radius:8px;
+    margin-bottom:20px;
 }
 
 footer{
     background:#2e8b57;
     color:white;
     text-align:center;
-    padding:20px;
-    margin-top:20px;
-}
-
-@media(max-width:768px){
-
-main{
-grid-template-columns:1fr;
-}
-
-nav ul{
-flex-direction:column;
-text-align:center;
-}
-
+    padding:15px;
 }
 </style>
 
@@ -102,76 +81,71 @@ text-align:center;
 
 <header>
     <h1>Empatia e Cooperação</h1>
-    <p>Pequenas atitudes podem transformar o mundo.</p>
-</header>
 
-<nav>
-    <ul>
-        <li><a href="#">Início</a></li>
-        <li><a href="#">Empatia</a></li>
-        <li><a href="#">Cooperação</a></li>
-        <li><a href="#">Contato</a></li>
-    </ul>
-</nav>
+    <nav>
+        <a href="#empatia">Empatia</a>
+        <a href="#cooperacao">Cooperação</a>
+        <a href="#beneficios">Benefícios</a>
+    </nav>
+</header>
 
 <main>
 
-<section>
+<section id="empatia">
     <h2>O que é Empatia?</h2>
-
     <p>
         Empatia é a capacidade de compreender os sentimentos,
-        emoções e perspectivas das outras pessoas. Ela fortalece
-        as relações e contribui para uma convivência mais respeitosa.
-    </p>
-
-    <br>
-
-    <p>
-        Quando praticamos a empatia, ouvimos com atenção,
-        respeitamos diferenças e buscamos compreender antes de julgar.
+        pensamentos e necessidades das outras pessoas, promovendo
+        respeito, diálogo e convivência saudável.
     </p>
 </section>
 
-<aside>
-    <h2>Dicas</h2>
-
-    <ul>
-        <li>Ouça com atenção.</li>
-        <li>Respeite opiniões.</li>
-        <li>Ajude quem precisa.</li>
-        <li>Compartilhe conhecimento.</li>
-        <li>Valorize o trabalho em equipe.</li>
-    </ul>
-</aside>
-
-<article>
+<section id="cooperacao">
     <h2>Cooperação</h2>
 
+    <article>
+        <h3>Trabalho em equipe</h3>
+        <p>
+            Cooperar significa unir esforços para alcançar objetivos
+            comuns, valorizando a participação de todos.
+        </p>
+    </article>
+
+    <article>
+        <h3>Respeito às diferenças</h3>
+        <p>
+            Quando colaboramos, aprendemos a ouvir opiniões diferentes
+            e encontramos soluções mais criativas e eficientes.
+        </p>
+    </article>
+</section>
+
+<aside>
+    <h3>Frase inspiradora</h3>
     <p>
-        Cooperar significa trabalhar em conjunto para alcançar objetivos
-        comuns. A união de esforços gera melhores resultados, fortalece
-        amizades e cria ambientes mais harmoniosos.
+        "Pequenos gestos de empatia podem transformar grandes desafios
+        em oportunidades de cooperação."
     </p>
+</aside>
 
-    <br>
-
-    <h3>Benefícios</h3>
+<section id="beneficios">
+    <h2>Benefícios</h2>
 
     <ul>
         <li>Melhora a comunicação.</li>
-        <li>Estimula o respeito.</li>
-        <li>Facilita a resolução de problemas.</li>
-        <li>Promove solidariedade.</li>
+        <li>Fortalece amizades.</li>
+        <li>Reduz conflitos.</li>
+        <li>Incentiva o trabalho em equipe.</li>
+        <li>Cria um ambiente mais acolhedor.</li>
     </ul>
-
-</article>
+</section>
 
 </main>
 
 <footer>
-    <p>© 2026 - Página educativa sobre Empatia e Cooperação.</p>
+    <p>Projeto Web - Tema: Empatia e Cooperação</p>
 </footer>
 
 </body>
 </html>
+```
